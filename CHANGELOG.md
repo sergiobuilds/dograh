@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.56.1 (2026-12-29)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Other Changes
+* fix(ci): tag dograh-ee when the release tag is missing by @a6kme in https://github.com/dograh-hq/dograh/pull/1257
+
+
+**Full Changelog**: https://github.com/dograh-hq/dograh/compare/dograh-v1.56.0...dograh-v1.56.1
+
 ## 1.56.0 (2026-12-29)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
